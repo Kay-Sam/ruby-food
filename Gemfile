@@ -38,7 +38,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # File uploads / image processing
-gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 2.0"
 
 # =========================
 # Development & Test
